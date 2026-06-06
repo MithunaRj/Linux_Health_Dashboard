@@ -8,5 +8,7 @@ Date=$(date)
 echo $Date
 Host=$(hostname)
 echo "Hostname:" " $Host"
+Uptime=$(uptime | awk '{print $2 " " $3 " " $4}' | cut -d , -f1)
+echo "System Uptime:" "$Uptime"
 
 
