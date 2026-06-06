@@ -1,0 +1,11 @@
+# Generated reports
+reports/*.log
+
+# Vim swap files
+*.swp
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
