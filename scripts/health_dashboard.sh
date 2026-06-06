@@ -25,5 +25,9 @@ echo "                "
 Logged_Users=$( who | awk '{print $1}')
 echo "Logged In Users:"
 echo "$Logged_Users"
+echo "     "
+Top_Cpu_Processes=$( ps aux --sort=-%cpu |awk '{print $2 "  " $3 "  " $11}'| head -n 6 | column -t )
+echo "Top CPU Processes:"
+echo "$Top_Cpu_Processes"
 
 
