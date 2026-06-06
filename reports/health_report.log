@@ -1,0 +1,42 @@
+   
+---------------
+SYSTEM HEALTH DASHBOARD
+---------------
+                
+Sat Jun 6 17:30:13 UTC 2026
+                
+Hostname:  DESKTOP-HUTUM28
+                
+System Uptime: up 3hours 06mins
+                
+Memory Usage:
+Total: 3.7Gi
+Used: 477Mi
+Free:3.2Gi
+                
+Disk Usage:
+Filesystem  Size   Used  Avail  Use%
+drivers     477G   161G  316G   34%
+/dev/sdd    1007G  3.2G  953G   1%
+rootfs      1.9G   2.8M  1.9G   1%
+C:\         477G   161G  316G   34%
+tmpfs       382M   20K   382M   1%
+                
+Logged In Users:
+mithuna
+     
+Top CPU Processes:
+PID   %CPU  COMMAND
+1823  25.0  /bin/bash
+205   0.2   /usr/bin/containerd
+312   0.1   /usr/bin/dockerd
+1     0.0   /sbin/init
+100   0.0   /usr/lib/systemd/systemd-udevd
+                
+Top Memory Processes:
+PID  %MEM  COMMAND
+312  2.0   /usr/bin/dockerd
+205  1.2   /usr/bin/containerd
+236  0.5   /usr/bin/python3
+51   0.4   /usr/lib/systemd/systemd-journald
+1    0.3   /sbin/init
